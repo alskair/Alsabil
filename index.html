@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شركة السبيل الدولية للصرافة</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body { font-family: 'Cairo', sans-serif; scroll-behavior: smooth; }
+        .hero-bg {
+            background: linear-gradient(rgba(15, 33, 64, 0.85), rgba(15, 33, 64, 0.85)), 
+                        url('https://images.unsplash.com/photo-1580519542036-c47de6196ba5?auto=format&fit=crop&q=80');
+            background-size: cover;
+            background-position: center;
+        }
+        .gradient-border { border-bottom: 3px solid #f59e0b; width: 50px; margin: 10px auto; }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800">
+
+    <!-- Header / Nav -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <div class="container mx-auto px-4 py-3 flex flex-wrap justify-between items-center">
+            <!-- Logo -->
+            <div class="flex items-center space-x-3 space-x-reverse">
+                <div class="bg-blue-900 p-2 rounded-lg">
+                    <i class="fas fa-money-bill-transfer text-white text-2xl"></i>
+                </div>
+                <div>
+                    <h1 class="text-xl font-bold text-blue-900 leading-tight">شركة السبيل الدولية للصرافة</h1>
+                    <p class="text-xs text-orange-500 font-semibold">تحـويـلات مـالـيـة وصـرافـة</p>
+                </div>
+            </div>
+
+            <!-- Navigation (Updated) -->
+            <nav class="hidden md:flex space-x-8 space-x-reverse text-sm font-bold">
+                <a href="#home" class="text-orange-500 border-b-2 border-orange-500 pb-1">الرئيسية</a>
+                <a href="#about" class="hover:text-orange-500 transition">من نحن</a>
+                <a href="#services" class="hover:text-orange-500 transition">خدماتنا</a>
+                <a href="#contact" class="hover:text-orange-500 transition">تواصل معنا</a>
+            </nav>
+
+            <!-- Phone -->
+            <div class="flex items-center space-x-4 space-x-reverse">
+                <a href="tel:0911676175" class="bg-gray-100 px-4 py-2 rounded-full text-sm font-bold flex items-center border hover:bg-gray-200 transition">
+                    <i class="fas fa-phone-alt ml-2 text-blue-900"></i>
+                    0911676175
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-bg min-h-[600px] flex items-center text-center text-white px-4">
+        <div class="container mx-auto">
+            <h2 class="text-4xl md:text-6xl font-bold mb-4">السبيل الدولية للصرافة</h2>
+            <p class="text-xl md:text-2xl text-orange-400 mb-6 font-light">خدمات مالية آمنة وموثوقة</p>
+            <p class="max-w-2xl mx-auto text-gray-300 mb-10 leading-relaxed">
+                تحويلات مالية محلية ودولية، صرافة وتحويل العملات الأجنبية <br> مرخصة من قبل مصرف ليبيا المركزي
+            </p>
+            <div class="flex flex-col md:flex-row justify-center gap-4">
+                <a href="#contact" class="border-2 border-white hover:bg-white hover:text-blue-900 text-white px-8 py-3 rounded-lg font-bold flex items-center justify-center transition">
+                    تواصل معنا <i class="fas fa-phone-alt mr-2"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="py-20 bg-white relative overflow-hidden">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-3xl font-bold text-blue-900">نبذة عن الشركة</h3>
+            <div class="gradient-border mb-8"></div>
+            <p class="max-w-4xl mx-auto text-gray-600 leading-loose mb-12">
+                شركة <span class="font-bold text-blue-900">السبيل الدولية للصرافة</span> مؤسسة مالية ليبية، تعمل وفق القوانين واللوائح الصادرة عن مصرف ليبيا المركزي. تُعنى الشركة بتقديم خدمات التحويلات المالية المحلية والدولية، وصرف العملات الأجنبية، ضمن إطار منضبط يراعي الشفافية والأمان المالي في جميع العمليات.
+            </p>
+            
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white p-8 rounded-2xl shadow-xl border-b-4 border-orange-500 hover:-translate-y-2 transition duration-300">
+                    <div class="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-shield-alt text-orange-500 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">الأمان المالي</h4>
+                    <p class="text-gray-500 text-sm">الالتزام بتطبيق معايير أمان صارمة في جميع المعاملات المالية.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl border-b-4 border-blue-900 hover:-translate-y-2 transition duration-300">
+                    <div class="bg-blue-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-check-circle text-blue-900 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">الشفافية والمصداقية</h4>
+                    <p class="text-gray-500 text-sm">عرض المعلومات المالية بشكل واضح ودقيق للعملاء في كل مرحلة.</p>
+                </div>
+                <div class="bg-white p-8 rounded-2xl shadow-xl border-b-4 border-orange-500 hover:-translate-y-2 transition duration-300">
+                    <div class="bg-orange-100 w-16 h-16 rounded-full flex items-center justify-center mx-auto mb-6">
+                        <i class="fas fa-bolt text-orange-500 text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4">الكفاءة التشغيلية</h4>
+                    <p class="text-gray-500 text-sm">تنظيم العمليات بما يتيح سرعة الأداء ودقة النتائج النهائية.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="py-20 bg-gray-100 bg-[url('https://www.transparenttextures.com/patterns/cubes.png')]">
+        <div class="container mx-auto px-4 text-center">
+            <div class="inline-block p-3 bg-blue-900 rounded-lg mb-4 text-white">
+                <i class="fas fa-briefcase text-2xl"></i>
+            </div>
+            <h3 class="text-3xl font-bold text-blue-900">خدماتنا</h3>
+            <p class="text-gray-500 mt-2 mb-12">نقدم مجموعة متكاملة من الخدمات المالية</p>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-right relative overflow-hidden group">
+                    <div class="bg-blue-900 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-exchange-alt text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4 text-blue-900">التحويلات المالية</h4>
+                    <p class="text-gray-600 text-sm mb-6">استقبال وإرسال الأموال داخل ليبيا وخارجها بطريقة منظمة وفق الإجراءات المصرفية المعتمدة.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> تحويلات محلية سريعة</li>
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> تحويلات دولية آمنة</li>
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> إجراءات مبسطة</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-right relative overflow-hidden group border-2 border-orange-500">
+                    <div class="bg-blue-900 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-coins text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4 text-blue-900">الصرافة وتحويل العملات</h4>
+                    <p class="text-gray-600 text-sm mb-6">شراء وبيع العملات الأجنبية وفق أسعار السوق الحالية مع متابعة مستمرة للأسعار العالمية.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> أسعار تنافسية</li>
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> تحديث مستمر للأسعار</li>
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> محول عملات فوري</li>
+                    </ul>
+                </div>
+                <div class="bg-white rounded-3xl p-8 shadow-lg text-right relative overflow-hidden group">
+                    <div class="bg-blue-900 w-16 h-16 rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition">
+                        <i class="fas fa-handshake text-white text-2xl"></i>
+                    </div>
+                    <h4 class="text-xl font-bold mb-4 text-blue-900">خدمات مالية إضافية</h4>
+                    <p class="text-gray-600 text-sm mb-6">تقديم استشارات مالية وإرشادات للعملاء فيما يخص التحويلات والصرف بما يتوافق مع اللوائح.</p>
+                    <ul class="space-y-3 text-sm text-gray-500">
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> استشارات مالية</li>
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> إرشادات متخصصة</li>
+                        <li><i class="fas fa-check text-orange-500 ml-2"></i> دعم مستمر</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-20 bg-white">
+        <div class="container mx-auto px-4">
+            <div class="text-center mb-12">
+                <div class="inline-block p-3 bg-blue-900 rounded-lg mb-4 text-white">
+                    <i class="fas fa-headset text-2xl"></i>
+                </div>
+                <h3 class="text-3xl font-bold text-blue-900">تواصل معنا</h3>
+                <p class="text-gray-500 mt-2">نحن هنا لخدمتك</p>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8 items-start">
+                <div class="md:col-span-1 space-y-6">
+                    <div class="bg-gray-50 p-6 rounded-2xl flex items-center space-x-4 space-x-reverse border">
+                        <div class="bg-orange-500 p-4 rounded-xl text-white">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-blue-900">العنوان</h5>
+                            <p class="text-sm text-gray-600">ليبيا - مصراتة - بجوار السوق المغلق</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl flex items-center space-x-4 space-x-reverse border">
+                        <div class="bg-orange-500 p-4 rounded-xl text-white">
+                            <i class="fas fa-phone-alt"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-blue-900">الهاتف</h5>
+                            <p class="text-sm text-gray-600">0911676175</p>
+                        </div>
+                    </div>
+                    <div class="bg-gray-50 p-6 rounded-2xl flex items-center space-x-4 space-x-reverse border">
+                        <div class="bg-orange-500 p-4 rounded-xl text-white">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h5 class="font-bold text-blue-900">البريد الإلكتروني</h5>
+                            <p class="text-sm text-gray-600">info@alsabil.ly</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="md:col-span-2 bg-white shadow-2xl rounded-3xl p-8 border">
+                    <h4 class="text-xl font-bold mb-6 flex items-center text-green-600">
+                        <i class="fab fa-whatsapp ml-2 text-2xl"></i> تواصل معنا عبر واتساب
+                    </h4>
+                    <form class="space-y-4">
+                        <div class="grid md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-bold mb-2">الاسم</label>
+                                <input type="text" id="name" placeholder="أدخل اسمك" class="w-full bg-gray-50 border rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+                            </div>
+                            <div>
+                                <label class="block text-sm font-bold mb-2">رقم الهاتف</label>
+                                <input type="text" id="phone" placeholder="أدخل رقم هاتفك" class="w-full bg-gray-50 border rounded-lg px-4 py-3 outline-none focus:border-orange-500">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-bold mb-2">الرسالة</label>
+                            <textarea id="message" rows="4" placeholder="اكتب رسالتك هنا..." class="w-full bg-gray-50 border rounded-lg px-4 py-3 outline-none focus:border-orange-500"></textarea>
+                        </div>
+                        <button type="button" onclick="sendWhatsApp()" class="w-full bg-green-500 hover:bg-green-600 text-white font-bold py-4 rounded-lg flex items-center justify-center transition">
+                            <i class="fab fa-whatsapp ml-2 text-xl"></i> إرسال عبر واتساب
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Map Section -->
+    <section class="py-10 bg-gray-50">
+        <div class="container mx-auto px-4 text-center">
+            <h3 class="text-xl font-bold mb-6 text-blue-900">موقعنا في مصراتة - ليبيا</h3>
+            <div class="rounded-3xl overflow-hidden shadow-lg h-80 border-4 border-white">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d53609.61058206771!2d15.048942258203125!3d32.37340030000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x13a9394600108397%3A0x6b42b4501a37c050!2sMisrata%2C%20Libya!5e0!3m2!1sen!2sly!4v1714900000000!5m2!1sen!2sly" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-blue-950 text-white pt-16 pb-8">
+        <div class="container mx-auto px-4 grid md:grid-cols-4 gap-12 text-right">
+            <div class="md:col-span-1">
+                <div class="flex items-center space-x-3 space-x-reverse mb-6">
+                    <i class="fas fa-money-bill-transfer text-orange-500 text-3xl"></i>
+                    <h2 class="text-xl font-bold">السبيل الدولية للصرافة</h2>
+                </div>
+                <p class="text-sm text-gray-400 leading-relaxed">
+                    شركة السبيل الدولية للصرافة - مؤسسة مالية ليبية مرخصة من قبل مصرف ليبيا المركزي.
+                </p>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-6 text-orange-500">روابط سريعة</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li><a href="#home" class="hover:text-white transition">الرئيسية</a></li>
+                    <li><a href="#about" class="hover:text-white transition">من نحن</a></li>
+                    <li><a href="#services" class="hover:text-white transition">خدماتنا</a></li>
+                    <li><a href="#contact" class="hover:text-white transition">تواصل معنا</a></li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-6 text-orange-500">معلومات الاتصال</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li class="flex items-center justify-start"><i class="fas fa-map-marker-alt ml-3 text-orange-500"></i> ليبيا - مصراتة - بجوار السوق المغلق</li>
+                    <li class="flex items-center justify-start"><i class="fas fa-phone-alt ml-3 text-orange-500"></i> 0911676175</li>
+                    <li class="flex items-center justify-start"><i class="fas fa-calendar-alt ml-3 text-orange-500"></i> الترخيص: 2025-24246</li>
+                </ul>
+            </div>
+
+            <div>
+                <h4 class="text-lg font-bold mb-6 text-orange-500">ساعات العمل</h4>
+                <ul class="space-y-4 text-sm text-gray-400">
+                    <li class="flex justify-between border-b border-blue-900 pb-2"><span>السبت - الخميس:</span> <span>9:00 ص - 5:00 م</span></li>
+                    <li class="flex justify-between text-orange-400"><span>الجمعة:</span> <span>مغلق</span></li>
+                </ul>
+            </div>
+        </div>
+        <div class="container mx-auto px-4 mt-16 pt-8 border-t border-blue-900 text-center text-xs text-gray-500">
+            جميع الحقوق محفوظة &copy; 2026 شركة السبيل الدولية للصرافة.
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#home" class="fixed bottom-6 left-6 bg-orange-500 text-white w-12 h-12 rounded-full flex items-center justify-center shadow-lg hover:bg-orange-600 transition">
+        <i class="fas fa-chevron-up"></i>
+    </a>
+
+    <script>
+        function sendWhatsApp() {
+            const name = document.getElementById('name').value;
+            const phone = document.getElementById('phone').value;
+            const msg = document.getElementById('message').value;
+            const companyPhone = "218911676175"; 
+            const text = `مرحباً شركة السبيل،\nالاسم: ${name}\nرقم الهاتف: ${phone}\nالرسالة: ${msg}`;
+            window.open(`https://wa.me/${companyPhone}?text=${encodeURIComponent(text)}`, '_blank');
+        }
+    </script>
+</body>
+</html>
